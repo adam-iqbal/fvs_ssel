@@ -26,7 +26,7 @@ fvs_ssel_bar <- function(W, X, s, y, group_sel, group_out,
   # c_del - Parameter for delta^2 adjustment to weights, del = c_del/sqrt(nrow(X))
   # c - Parameter for threshold, which is set to c*sqrt(log(nrow(X))/nrow(X))
   # a_ls - Armjo line search parameter
-  # method - Redundant parameter that has not been updated, 2 is the default and it should not be changed
+  # method - Now-defunct parameter that has not been updated, 2 is the default and it should not be changed (and will result in errors if it is)
   
   require(sampleSelection)
   
